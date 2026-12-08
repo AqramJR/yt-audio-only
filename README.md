@@ -14,7 +14,8 @@ the choice is remembered across videos, tabs and restarts.
 
 1. Open `chrome://extensions` (Edge: `edge://extensions`).
 2. Turn on **Developer mode** (top-right).
-3. Click **Load unpacked** and select this folder — `D:\c++\YT music`.
+3. Click **Load unpacked** and select this repo's folder (the one containing
+   `manifest.json`).
 4. Open any YouTube video. A headphones icon appears in the player's bottom-right
    controls, next to the captions/settings buttons.
 
@@ -108,7 +109,7 @@ YouTube tab listens for changes, so turning it on in one tab applies everywhere.
 * **Change the quality floor** — in `page.js`, edit `QUALITY_ORDER`. It is ordered
   lowest → highest, and the first level the video actually offers is used:
   `['tiny', 'small', 'medium', 'large']` (`tiny` = 144p, `small` = 240p).
-* **Change the text on the overlay** — edit `buildOverlay()` in `page.js` and the
+* **Change the text on the overlay** — edit `ensureOverlay()` in `page.js` and the
   `#yao-overlay` rules in `styles.css`.
 * **Move the button** — in `ensureButton()`, replace `controls.firstElementChild`
   with another reference point (e.g. `controls.querySelector('.ytp-settings-button')`).
