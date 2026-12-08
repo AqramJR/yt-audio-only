@@ -5,6 +5,8 @@ is hidden, playback quality is locked to the **lowest available video level
 (144p)** so the stream costs a fraction of the data, and the screen is replaced by
 **audio-reactive visuals** that dance with the music.
 
+![Audio-only mode with reactive visuals](docs/preview.png)
+
 You toggle it with a **headphones button inside the YouTube player controls**, and
 the choice is remembered across videos, tabs and restarts.
 
